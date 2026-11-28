@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Malav Joshi — I build ML systems that don't die. ML Infrastructure and Reliability engineer.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#05130d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.32" r="0.55">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.82" cy="0.4" r="0.4">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#d1fae5"/>
+      <stop offset="1" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="floorFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="floorMask"><rect x="0" y="345" width="1200" height="95" fill="url(#floorFade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="440" rx="18"/></clipPath>
+    <clipPath id="typeClip"><rect x="56" y="64" width="0" height="40"><animate attributeName="width" from="0" to="150" dur="0.9s" begin="0.2s" fill="freeze"/></rect></clipPath>
+    <filter id="blur6" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+    <linearGradient id="tileFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132a1f"/>
+      <stop offset="1" stop-color="#0c1a14"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .fade { opacity: 0; animation: fadeUp 0.8s ease-out forwards; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .blink { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .cursor { animation: cursor 1s steps(1) infinite; }
+    @keyframes cursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .blink, .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <!-- background -->
+    <rect width="1200" height="440" fill="url(#bg)"/>
+    <rect width="1200" height="440" fill="url(#glow)"/>
+    <rect width="1200" height="440" fill="url(#glow2)"/>
+
+    <!-- 3D perspective floor that scrolls toward you -->
+    <g mask="url(#floorMask)" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1">
+      <line x1="600" y1="345" x2="-900" y2="440"/>
+      <line x1="600" y1="345" x2="-600" y2="440"/>
+      <line x1="600" y1="345" x2="-300" y2="440"/>
+      <line x1="600" y1="345" x2="0" y2="440"/>
+      <line x1="600" y1="345" x2="200" y2="440"/>
+      <line x1="600" y1="345" x2="400" y2="440"/>
+      <line x1="600" y1="345" x2="600" y2="440"/>
+      <line x1="600" y1="345" x2="800" y2="440"/>
+      <line x1="600" y1="345" x2="1000" y2="440"/>
+      <line x1="600" y1="345" x2="1200" y2="440"/>
+      <line x1="600" y1="345" x2="1500" y2="440"/>
+      <line x1="600" y1="345" x2="1800" y2="440"/>
+      <line x1="600" y1="345" x2="2100" y2="440"/>
+      <line x1="0" x2="1200" y1="348" y2="348"><animate attributeName="y1" values="348;353" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="348;353" dur="1.4s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="1200" y1="353" y2="353"><animate attributeName="y1" values="353;361" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="353;361" dur="1.4s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="1200" y1="361" y2="361"><animate attributeName="y1" values="361;373" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="361;373" dur="1.4s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="1200" y1="373" y2="373"><animate attributeName="y1" values="373;390" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="373;390" dur="1.4s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="1200" y1="390" y2="390"><animate attributeName="y1" values="390;414" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="390;414" dur="1.4s" repeatCount="indefinite"/></line>
+      <line x1="0" x2="1200" y1="414" y2="414"><animate attributeName="y1" values="414;448" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y2" values="414;448" dur="1.4s" repeatCount="indefinite"/></line>
+    </g>
+
+    <!-- heartbeat line -->
+    <g>
+      <path d="M0 330 H160 l14 -30 l14 52 l12 -38 l8 16 H470 l14 -30 l14 52 l12 -38 l8 16 H780 l14 -30 l14 52 l12 -38 l8 16 H1200"
+            fill="none" stroke="#22c55e" stroke-width="6" stroke-opacity="0.35" filter="url(#blur6)"/>
+      <path id="ecg" d="M0 330 H160 l14 -30 l14 52 l12 -38 l8 16 H470 l14 -30 l14 52 l12 -38 l8 16 H780 l14 -30 l14 52 l12 -38 l8 16 H1200"
+            fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linejoin="round"
+            stroke-dasharray="1500" stroke-dashoffset="1500">
+        <animate attributeName="stroke-dashoffset" values="1500;0;0" keyTimes="0;0.7;1" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="1;1;0" keyTimes="0;0.85;1" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <circle r="5" fill="#bbf7d0">
+        <animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.7;1" calcMode="linear"
+          path="M0 330 H160 l14 -30 l14 52 l12 -38 l8 16 H470 l14 -30 l14 52 l12 -38 l8 16 H780 l14 -30 l14 52 l12 -38 l8 16 H1200"/>
+        <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.7;0.75" dur="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- window chrome -->
+    <circle cx="30" cy="28" r="6" fill="#ff5f57"/>
+    <circle cx="50" cy="28" r="6" fill="#febc2e"/>
+    <circle cx="70" cy="28" r="6" fill="#28c840"/>
+    <text x="600" y="33" text-anchor="middle" class="mono" font-size="14" fill="#6b7280">malav@prod: ~ — uptime</text>
+
+    <!-- left column -->
+    <g clip-path="url(#typeClip)">
+      <text x="60" y="94" class="mono" font-size="22" fill="#4ade80">$ whoami</text>
+    </g>
+    <rect x="174" y="76" width="11" height="22" fill="#4ade80" class="cursor"/>
+
+    <text x="58" y="162" class="sans fade" style="animation-delay:0.9s" font-size="66" font-weight="800" fill="url(#name)" letter-spacing="-1">Malav Joshi</text>
+    <text x="60" y="205" class="sans fade" style="animation-delay:1.3s" font-size="27" font-weight="600" fill="#e6edf3">I build ML systems that don't die.</text>
+    <text x="60" y="240" class="mono fade" style="animation-delay:1.6s" font-size="16" fill="#8b949e">ML Infrastructure &amp; Reliability · MLOps · LLM observability</text>
+
+    <g class="fade" style="animation-delay:1.9s">
+      <rect x="60" y="258" width="300" height="34" rx="17" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.6"/>
+      <circle cx="82" cy="275" r="6" fill="#22c55e" class="blink"/>
+      <text x="98" y="280.5" class="mono" font-size="15" font-weight="700" fill="#4ade80" letter-spacing="1">ALL SYSTEMS OPERATIONAL</text>
+    </g>
+
+    <!-- right column: 3D metric tiles -->
+    <g class="fade" style="animation-delay:1.0s">
+      <polygon points="775,82 787,70 962,70 950,82" fill="#1f4d36"/>
+      <polygon points="950,82 962,70 962,162 950,174" fill="#0a1510"/>
+      <rect x="775" y="82" width="175" height="92" fill="url(#tileFace)" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="862" y="125" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="#ffffff">35/35</text>
+      <text x="862" y="154" text-anchor="middle" class="sans" font-size="17" fill="#9ca3af">correct refusals</text>
+    </g>
+    <g class="fade" style="animation-delay:1.2s">
+      <polygon points="975,82 987,70 1162,70 1150,82" fill="#1f4d36"/>
+      <polygon points="1150,82 1162,70 1162,162 1150,174" fill="#0a1510"/>
+      <rect x="975" y="82" width="175" height="92" fill="url(#tileFace)" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="1062" y="125" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="#ffffff">$0.0040</text>
+      <text x="1062" y="154" text-anchor="middle" class="sans" font-size="17" fill="#9ca3af">cost per question</text>
+    </g>
+    <g class="fade" style="animation-delay:1.4s">
+      <polygon points="775,202 787,190 962,190 950,202" fill="#1f4d36"/>
+      <polygon points="950,202 962,190 962,282 950,294" fill="#0a1510"/>
+      <rect x="775" y="202" width="175" height="92" fill="url(#tileFace)" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="862" y="245" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="#ffffff">14</text>
+      <text x="862" y="274" text-anchor="middle" class="sans" font-size="17" fill="#9ca3af">incidents logged</text>
+    </g>
+    <g class="fade" style="animation-delay:1.6s">
+      <polygon points="975,202 987,190 1162,190 1150,202" fill="#1f4d36"/>
+      <polygon points="1150,202 1162,190 1162,282 1150,294" fill="#0a1510"/>
+      <rect x="975" y="202" width="175" height="92" fill="url(#tileFace)" stroke="#22c55e" stroke-opacity="0.55"/>
+      <text x="1062" y="245" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="#ffffff">10</text>
+      <text x="1062" y="274" text-anchor="middle" class="sans" font-size="17" fill="#9ca3af">tagged releases</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="18" fill="none" stroke="#22c55e" stroke-opacity="0.25"/>
+</svg>

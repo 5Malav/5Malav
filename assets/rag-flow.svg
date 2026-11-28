@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" role="img" aria-label="How a question flows through llm-reliability-platform: cost guard, hybrid retrieval, distance gate, LLM with failover, grounding score, answer with sources. Every step is traced.">
+  <defs>
+    <marker id="arrow-4b5563" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4b5563"/></marker><marker id="arrow-ef4444" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#ef4444"/></marker>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="shadow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#1f2937"/></pattern>
+    <linearGradient id="shimmer" x1="0" x2="1">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22c55e" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3.5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t   { font: 700 19px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .s   { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #9ca3af; }
+    .lbl { font: 600 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .bar { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #c9d1d9; }
+    .hdr { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #6b7280; letter-spacing: 1px; }
+    .pop { opacity: 0; animation: pop 0.6s ease-out forwards; }
+    @keyframes pop { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .blink { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @media (prefers-reduced-motion: reduce) { .pop, .blink { animation: none; opacity: 1; } }
+  </style>
+
+  <rect width="1100" height="640" rx="18" fill="#0b1018"/>
+  <rect width="1100" height="640" rx="18" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="1099" height="639" rx="18" fill="none" stroke="#30363d"/>
+  <text x="40" y="38" class="hdr">LLM-RELIABILITY-PLATFORM · REQUEST PATH</text>
+  <g transform="translate(822 26)">
+    <circle cx="0" cy="7" r="5" fill="#4ade80"/><text x="12" y="12" class="hdr">answered</text>
+    <circle cx="112" cy="7" r="5" fill="#fbbf24"/><text x="124" y="12" class="hdr">refused</text>
+    <circle cx="214" cy="7" r="5" fill="#f87171"/><text x="226" y="12" class="hdr">429</text>
+  </g>
+
+  <path d="M239.0 292.0 H302" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow-4b5563)"/><path d="M509.0 292.0 H572" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow-4b5563)"/><path d="M779.0 292.0 H842" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow-4b5563)"/><path d="M405.0 234 V186" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrow-ef4444)"/><text x="419.0" y="212.0" class="lbl" fill="#fca5a5" text-anchor="start">over limit</text><path d="M945.0 234 V186" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrow-ef4444)"/><text x="959.0" y="212.0" class="lbl" fill="#fca5a5" text-anchor="start">out of scope</text><path d="M945.0 336 V375 H270.0 V418" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow-4b5563)"/><text x="931.0" y="363" class="lbl" fill="#86efac" text-anchor="end">in scope</text><path d="M374.0 482.0 H447" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow-4b5563)"/><path d="M654.0 482.0 H727" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow-4b5563)"/>
+  
+  <g>
+    <circle r="12" fill="#4ade80" opacity="0" filter="url(#glow)">
+      <animateMotion path="M135.0 292.0 H945.0 V375 H270.0 V482.0 H830.0" dur="7s" begin="2.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.03;0.97;1" dur="7s" begin="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="#4ade80" opacity="0">
+      <animateMotion path="M135.0 292.0 H945.0 V375 H270.0 V482.0 H830.0" dur="7s" begin="2.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03;0.97;1" dur="7s" begin="2.0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <circle r="12" fill="#4ade80" opacity="0" filter="url(#glow)">
+      <animateMotion path="M135.0 292.0 H945.0 V375 H270.0 V482.0 H830.0" dur="7s" begin="4.4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.03;0.97;1" dur="7s" begin="4.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="#4ade80" opacity="0">
+      <animateMotion path="M135.0 292.0 H945.0 V375 H270.0 V482.0 H830.0" dur="7s" begin="4.4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03;0.97;1" dur="7s" begin="4.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <circle r="12" fill="#4ade80" opacity="0" filter="url(#glow)">
+      <animateMotion path="M135.0 292.0 H945.0 V375 H270.0 V482.0 H830.0" dur="7s" begin="6.7s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.03;0.97;1" dur="7s" begin="6.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="#4ade80" opacity="0">
+      <animateMotion path="M135.0 292.0 H945.0 V375 H270.0 V482.0 H830.0" dur="7s" begin="6.7s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03;0.97;1" dur="7s" begin="6.7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <circle r="12" fill="#f87171" opacity="0" filter="url(#glow)">
+      <animateMotion path="M135.0 292.0 H405.0 V122.0" dur="9s" begin="3.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.22;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0;0" keyTimes="0;0.04;0.18;0.22;1" dur="9s" begin="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="#f87171" opacity="0">
+      <animateMotion path="M135.0 292.0 H405.0 V122.0" dur="9s" begin="3.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.22;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.18;0.22;1" dur="9s" begin="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <circle r="12" fill="#fbbf24" opacity="0" filter="url(#glow)">
+      <animateMotion path="M135.0 292.0 H945.0 V122.0" dur="9s" begin="7.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.32;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;0.35;0.35;0;0" keyTimes="0;0.04;0.28;0.32;1" dur="9s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="#fbbf24" opacity="0">
+      <animateMotion path="M135.0 292.0 H945.0 V122.0" dur="9s" begin="7.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.32;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.28;0.32;1" dur="9s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <g class="pop" style="animation-delay:0.0s">
+    <ellipse cx="141.0" cy="344" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="40,250 54,236 244,236 230,250" fill="#1f4d36" stroke="#22c55e" stroke-opacity="0.5"/>
+    <polygon points="230,250 244,236 244,320 230,334" fill="#08140e" stroke="#22c55e" stroke-opacity="0.5"/>
+    <rect x="40" y="250" width="190" height="84" fill="#0f2219" stroke="#22c55e" stroke-width="1.6" stroke-opacity="0.75"></rect>
+    <rect x="40" y="250" width="190" height="4" fill="#22c55e" opacity="0.85"/>
+    <text x="135.0" y="290" text-anchor="middle" class="t">Question</text>
+    <text x="135.0" y="314" text-anchor="middle" class="s">user asks</text>
+  </g>
+  <g class="pop" style="animation-delay:0.15s">
+    <ellipse cx="411.0" cy="344" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="310,250 324,236 514,236 500,250" fill="#5c4310" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <polygon points="500,250 514,236 514,320 500,334" fill="#160f04" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <rect x="310" y="250" width="190" height="84" fill="#2a1f0a" stroke="#f59e0b" stroke-width="1.6" stroke-opacity="0.75"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.4s" begin="0.15s" repeatCount="indefinite"/></rect>
+    <rect x="310" y="250" width="190" height="4" fill="#f59e0b" opacity="0.85"/>
+    <text x="405.0" y="290" text-anchor="middle" class="t">Cost guard</text>
+    <text x="405.0" y="314" text-anchor="middle" class="s">100 questions / day</text>
+  </g>
+  <g class="pop" style="animation-delay:0.3s">
+    <ellipse cx="681.0" cy="344" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="580,250 594,236 784,236 770,250" fill="#1f4d36" stroke="#22c55e" stroke-opacity="0.5"/>
+    <polygon points="770,250 784,236 784,320 770,334" fill="#08140e" stroke="#22c55e" stroke-opacity="0.5"/>
+    <rect x="580" y="250" width="190" height="84" fill="#0f2219" stroke="#22c55e" stroke-width="1.6" stroke-opacity="0.75"></rect>
+    <rect x="580" y="250" width="190" height="4" fill="#22c55e" opacity="0.85"/>
+    <text x="675.0" y="290" text-anchor="middle" class="t">Hybrid retrieval</text>
+    <text x="675.0" y="314" text-anchor="middle" class="s">vector + BM25 → RRF</text>
+  </g>
+  <g class="pop" style="animation-delay:0.45s">
+    <ellipse cx="951.0" cy="344" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="850,250 864,236 1054,236 1040,250" fill="#5c4310" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <polygon points="1040,250 1054,236 1054,320 1040,334" fill="#160f04" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <rect x="850" y="250" width="190" height="84" fill="#2a1f0a" stroke="#f59e0b" stroke-width="1.6" stroke-opacity="0.75"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.4s" begin="0.45s" repeatCount="indefinite"/></rect>
+    <rect x="850" y="250" width="190" height="4" fill="#f59e0b" opacity="0.85"/>
+    <text x="945.0" y="290" text-anchor="middle" class="t">Distance gate</text>
+    <text x="945.0" y="314" text-anchor="middle" class="s">is it in scope?</text>
+  </g>
+  <g class="pop" style="animation-delay:0.6s">
+    <ellipse cx="411.0" cy="174" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="310,80 324,66 514,66 500,80" fill="#5c1d1d" stroke="#ef4444" stroke-opacity="0.5"/>
+    <polygon points="500,80 514,66 514,150 500,164" fill="#160707" stroke="#ef4444" stroke-opacity="0.5"/>
+    <rect x="310" y="80" width="190" height="84" fill="#2a0f0f" stroke="#ef4444" stroke-width="1.6" stroke-opacity="0.75"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></rect>
+    <rect x="310" y="80" width="190" height="4" fill="#ef4444" opacity="0.85"/>
+    <text x="405.0" y="120" text-anchor="middle" class="t">HTTP 429</text>
+    <text x="405.0" y="144" text-anchor="middle" class="s">before any LLM spend</text>
+  </g>
+  <g class="pop" style="animation-delay:0.75s">
+    <ellipse cx="951.0" cy="174" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="850,80 864,66 1054,66 1040,80" fill="#5c1d1d" stroke="#ef4444" stroke-opacity="0.5"/>
+    <polygon points="1040,80 1054,66 1054,150 1040,164" fill="#160707" stroke="#ef4444" stroke-opacity="0.5"/>
+    <rect x="850" y="80" width="190" height="84" fill="#2a0f0f" stroke="#ef4444" stroke-width="1.6" stroke-opacity="0.75"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.4s" begin="0.75s" repeatCount="indefinite"/></rect>
+    <rect x="850" y="80" width="190" height="4" fill="#ef4444" opacity="0.85"/>
+    <text x="945.0" y="120" text-anchor="middle" class="t">Refuse</text>
+    <text x="945.0" y="144" text-anchor="middle" class="s">$0 · sub-second</text>
+  </g>
+  <g class="pop" style="animation-delay:0.9s">
+    <ellipse cx="276.0" cy="534" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="175,440 189,426 379,426 365,440" fill="#3d2f6b" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <polygon points="365,440 379,426 379,510 365,524" fill="#0e0a19" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <rect x="175" y="440" width="190" height="84" fill="#1c1530" stroke="#a78bfa" stroke-width="1.6" stroke-opacity="0.75"></rect>
+    <rect x="175" y="440" width="190" height="4" fill="#a78bfa" opacity="0.85"/>
+    <text x="270.0" y="480" text-anchor="middle" class="t">LLM + failover</text>
+    <text x="270.0" y="504" text-anchor="middle" class="s">Claude → OpenAI</text>
+  </g>
+  <g class="pop" style="animation-delay:1.05s">
+    <ellipse cx="556.0" cy="534" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="455,440 469,426 659,426 645,440" fill="#1f4d36" stroke="#22c55e" stroke-opacity="0.5"/>
+    <polygon points="645,440 659,426 659,510 645,524" fill="#08140e" stroke="#22c55e" stroke-opacity="0.5"/>
+    <rect x="455" y="440" width="190" height="84" fill="#0f2219" stroke="#22c55e" stroke-width="1.6" stroke-opacity="0.75"></rect>
+    <rect x="455" y="440" width="190" height="4" fill="#22c55e" opacity="0.85"/>
+    <text x="550.0" y="480" text-anchor="middle" class="t">Grounding score</text>
+    <text x="550.0" y="504" text-anchor="middle" class="s">flags fake citations</text>
+  </g>
+  <g class="pop" style="animation-delay:1.2s">
+    <ellipse cx="836.0" cy="534" rx="99.0" ry="9" fill="#000" opacity="0.45" filter="url(#shadow)"/>
+    <polygon points="735,440 749,426 939,426 925,440" fill="#155866" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <polygon points="925,440 939,426 939,510 925,524" fill="#051114" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <rect x="735" y="440" width="190" height="84" fill="#0b2229" stroke="#22d3ee" stroke-width="1.6" stroke-opacity="0.75"></rect>
+    <rect x="735" y="440" width="190" height="4" fill="#22d3ee" opacity="0.85"/>
+    <text x="830.0" y="480" text-anchor="middle" class="t">Answer + sources</text>
+    <text x="830.0" y="504" text-anchor="middle" class="s">traced &amp; costed</text>
+  </g>
+  
+  <g class="pop" style="animation-delay:1.6s">
+    <rect x="40" y="575" width="1024" height="44" rx="10" fill="#0d1117" stroke="#30363d"/>
+    <rect x="40" y="575" width="1024" height="44" rx="10" fill="url(#shimmer)"/>
+    <circle cx="66" cy="597" r="6" fill="#22c55e" class="blink"/>
+    <text x="84" y="603" class="bar">every step is traced → Langfuse (OpenTelemetry) · tokens · cost · outcome  →  Prometheus + Grafana</text>
+  </g>
+</svg>
